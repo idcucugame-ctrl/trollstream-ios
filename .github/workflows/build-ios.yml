@@ -1,0 +1,18 @@
+name: Build TrollStore IPA
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install xcodegen and ldid
+        run: brew install xcodegen ldid
+      - name: Build IPA
+        run: bash build_trollstore_ipa.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: JianghuStream-IPA
+          path: JianghuStream.ipa
