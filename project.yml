@@ -1,0 +1,26 @@
+name: TrollStream
+options:
+  bundleIdPrefix: com.trollstream
+  deploymentTarget:
+    iOS: '14.0'
+settings:
+  base:
+    CLANG_ENABLE_MODULES: YES
+    CLANG_ENABLE_OBJC_ARC: YES
+    ONLY_ACTIVE_ARCH: NO
+    SDKROOT: iphoneos
+    TARGETED_DEVICE_FAMILY: '1,2'
+    CODE_SIGNING_ALLOWED: NO
+    CODE_SIGNING_REQUIRED: NO
+targets:
+  TrollStream:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+    infoPlist:
+      path: Resources/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.trollstream.jianghu
+        PRODUCT_NAME: TrollStream
